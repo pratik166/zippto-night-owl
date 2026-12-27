@@ -1,0 +1,10 @@
+scenario,night_cm_8_weeks_inr
+"Actual (50/50 split), all four cities",-631513.4295999999
+"Free delivery for all, four cities",-892315.7660252156
+"Rs 25 fee for all, four cities",-368265.52538513043
+"Rs 25 fee, Bengaluru and Mumbai only",63504.52779638325
+"Rs 25 fee, Bengaluru and Mumbai, demand at weeks 13-16 rate",77323.58070997987
+"Rs 25 fee, Bengaluru only",72584.93596785003
+"Rs 25 fee, Mumbai only",-9080.408171466843
+"Rs 25 fee, Gurugram only",-222489.80267916946
+"Rs 25 fee, Hyderabad only",-209280.25050234422
