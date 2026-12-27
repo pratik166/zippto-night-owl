@@ -9,8 +9,8 @@ from reportlab.lib.units import mm
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Image, Preformatted
 
 # Fill these in, then rerun this script
-DASHBOARD_URL = ""
-REPO_URL = ""
+DASHBOARD_URL = "https://zippto-night-owl-ypaoa6adjnlccm5mjoqz36.streamlit.app/"
+REPO_URL = "https://github.com/pratik166/zippto-night-owl"
 
 R = Path(__file__).parent; out = lambda n: pd.read_csv(R / "outputs" / f"{n}.csv")
 ss = getSampleStyleSheet()
